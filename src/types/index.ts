@@ -77,7 +77,7 @@ export interface ExperienceItem {
   id: string;
   title: string;
   company: string;
-  type: 'Freelance' | 'Training' | 'Project';
+  type: 'Freelance' | 'Training' | 'Project' | 'Full-time & Freelance';
   duration: string;
   location: string;
   responsibilities: string[];
