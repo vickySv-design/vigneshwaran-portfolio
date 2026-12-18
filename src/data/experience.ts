@@ -3,7 +3,7 @@ import { ExperienceItem } from '../types';
 export const experienceData: ExperienceItem[] = [
   {
     id: 'nova-enterprises-freelance',
-    title: 'UI/UX Designer, Animator & Editor',
+    title: 'IT Consulting, UI/UX Designer, Animator & Editor',
     company: 'Novo Technologies',
     type: 'Full-time & Freelance',
     duration: 'Aug 2023 – Present',
