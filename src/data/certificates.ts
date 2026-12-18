@@ -2,6 +2,30 @@ import { Certificate } from '../types';
 
 export const certificatesData: Certificate[] = [
   {
+    id: 'qr-buddy-ijset-2026',
+    title: 'QR-Buddy: HMAC-Based Dynamic Attendance Tokens with Atomic Replay Control and Geofencing',
+    issuer: 'International Journal of Science, Engineering and Technology (IJSET)',
+    date: '2026',
+    type: 'Journal Publication Certificate',
+    category: 'Conference',
+    image: '/certificates/IJSET.jpg',
+    description: 'Published research paper (Paper ID: IJSET_V14I6_42158) exploring secure and dynamic attendance authentication using HMAC-based QR tokens, atomic replay prevention, and geofencing.',
+    highlights: ['IJSET Journal Publication', 'HMAC & Geofencing Security'],
+    associatedWith: 'R. Vigneshwaran, N. Mageshwaran, K. Ramkumar, M. N. Vasu, M. Lavanya'
+  },
+  {
+    id: 'thira-ijtret-2026',
+    title: 'THIRA: A Provenance-Aware Multi-Hazard Disaster Decision-Support Prototype for Tamil Nadu, India',
+    issuer: 'International Journal of Trendy Research in Engineering and Technology (IJTRET)',
+    date: '2026',
+    type: 'Journal Publication Certificate',
+    category: 'Conference',
+    image: '/certificates/IJTET.jpg',
+    description: 'Published research paper (Volume 10, Issue 6) focusing on a provenance-aware disaster decision-support approach for multi-hazard risk assessment in Tamil Nadu.',
+    highlights: ['IJTRET Journal Publication', 'Geospatial AI & Disaster Management'],
+    associatedWith: 'Department of Computer Science and Engineering, SSEC'
+  },
+  {
     id: 'ssec-visionary-award-2025',
     title: 'SSEC Visionary Award 2K25',
     issuer: 'Sree Sakthi Engineering College (Autonomous)',

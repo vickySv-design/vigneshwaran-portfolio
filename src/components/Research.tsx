@@ -72,19 +72,31 @@ export const Research: React.FC<ResearchProps> = ({ onOpenCertificateModal }) =>
                     {paper.description}
                   </p>
 
-                  <button
-                    onClick={() => onOpenCertificateModal('blockchain-research-2025')}
-                    className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-cyan-600 hover:bg-cyan-500 text-white font-semibold text-xs transition-colors shadow-md shadow-cyan-600/20"
-                  >
-                    <ImageIcon className="w-4 h-4" />
-                    <span>View Conference Presentation Certificate</span>
-                  </button>
+                  <div className="flex flex-wrap items-center gap-3">
+                    <button
+                      onClick={() => onOpenCertificateModal(paper.id === 'blockchain-data-security-2025' ? 'blockchain-research-2025' : paper.id)}
+                      className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-cyan-600 hover:bg-cyan-500 text-white font-semibold text-xs transition-colors shadow-md shadow-cyan-600/20"
+                    >
+                      <ImageIcon className="w-4 h-4" />
+                      <span>View Certificate</span>
+                    </button>
+                    {paper.link && (
+                      <a
+                        href={paper.link}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-indigo-600/90 hover:bg-indigo-500 text-white font-semibold text-xs transition-colors shadow-md shadow-indigo-600/20 border border-indigo-400/30"
+                      >
+                        <span>View Publication</span>
+                      </a>
+                    )}
+                  </div>
                 </div>
 
                 {/* Right Column Certificate Preview */}
                 <div className="lg:col-span-5 flex justify-center">
                   <div
-                    onClick={() => onOpenCertificateModal('blockchain-research-2025')}
+                    onClick={() => onOpenCertificateModal(paper.id === 'blockchain-data-security-2025' ? 'blockchain-research-2025' : paper.id)}
                     className="relative group cursor-pointer rounded-2xl overflow-hidden border border-cyan-500/40 shadow-2xl bg-slate-950 w-full max-w-md"
                   >
                     <img

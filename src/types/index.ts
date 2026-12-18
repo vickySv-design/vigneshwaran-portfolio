@@ -71,6 +71,7 @@ export interface ResearchPaper {
   organizedJointly?: string;
   description: string;
   image: string;
+  link?: string;
 }
 
 export interface ExperienceItem {
