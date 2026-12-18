@@ -6,17 +6,18 @@ export const experienceData: ExperienceItem[] = [
     title: 'UI/UX Designer, Animator & Editor',
     company: 'NOVA ENTERPRISES PRIVATE LIMITED',
     type: 'Freelance',
-    duration: 'Aug 2023 – Jul 2024',
+    duration: 'Aug 2023 – Present',
     location: 'Coimbatore, Tamil Nadu, India — Hybrid',
     responsibilities: [
-      'Designed user interfaces and visual layouts for client digital products',
+      'Designed user interfaces, user experiences (UI/UX), and 3D visual assets for client digital products',
+      'Integrated AI-driven workflows and Cloud solutions into creative and digital product pipelines',
       'Created engaging motion graphics and fluid animations',
       'Utilized Adobe Photoshop for graphic asset creation and UI mockups',
       'Utilized Adobe After Effects for motion design and dynamic visual effects',
       'Utilized Adobe Premiere Pro for professional video editing and audio sync',
       'Delivered polished, brand-aligned digital media assets for corporate client projects'
     ],
-    description: 'Freelance creative design and video editing role focused on high-quality visual content and user experience design.'
+    description: 'Freelance creative design, 3D, AI & Cloud, and video editing role focused on high-quality visual content and user experience design.'
   },
   {
     id: 'app-dev-training-session',
