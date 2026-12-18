@@ -4,10 +4,10 @@ export const experienceData: ExperienceItem[] = [
   {
     id: 'nova-enterprises-freelance',
     title: 'UI/UX Designer, Animator & Editor',
-    company: 'NOVA ENTERPRISES PRIVATE LIMITED',
+    company: 'Novo Technologies',
     type: 'Freelance',
     duration: 'Aug 2023 – Present',
-    location: 'Coimbatore, Tamil Nadu, India — Hybrid',
+    location: 'Bangalore, Karnataka, India — Hybrid',
     responsibilities: [
       'Designed user interfaces, user experiences (UI/UX), and 3D visual assets for client digital products',
       'Integrated AI-driven workflows and Cloud solutions into creative and digital product pipelines',
