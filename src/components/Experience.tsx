@@ -7,7 +7,7 @@ interface ExperienceProps {
 }
 
 export const Experience: React.FC<ExperienceProps> = ({ onOpenCertificateModal }) => {
-  const freelanceRole = experienceData.find(item => item.type === 'Freelance');
+  const freelanceRole = experienceData.find(item => item.type === 'Freelance' || item.type === 'Full-time & Freelance');
   const trainingRole = experienceData.find(item => item.type === 'Training');
 
   return (
