@@ -2,7 +2,7 @@ import { Achievement } from '../types';
 
 export const achievementsData: Achievement[] = [
   {
-    id: 'ssec-visionary-award',
+    id: 'ssec-visionary-award-2025',
     title: 'SSEC Visionary Award 2K25',
     recognition: 'Tech Excellence & Code Master Award',
     eventOrAward: 'SSEC Visionary Award 2K25',
@@ -13,7 +13,7 @@ export const achievementsData: Achievement[] = [
     isHero: true
   },
   {
-    id: 'uthra-project-expo',
+    id: 'uthra-project-expo-2026',
     title: 'Project Expo — UTHRA\'2K26',
     recognition: '1st Place Winner',
     eventOrAward: 'UTHRA\'2K26 Techno Cultural Fest',
@@ -23,7 +23,7 @@ export const achievementsData: Achievement[] = [
     image: '/certificates/uthra-project-expo-2026.jpeg'
   },
   {
-    id: 'digital-designing-award',
+    id: 'digital-designing-2024',
     title: 'Excellence in Digital Designing — CD Cover',
     recognition: 'Excellence Prize',
     eventOrAward: 'INTER "O" FEST-2K24',
@@ -34,7 +34,7 @@ export const achievementsData: Achievement[] = [
     image: '/certificates/digital-designing.jpg'
   },
   {
-    id: 'technovegenza-project-expo',
+    id: 'technovegenza-24',
     title: 'Technovegenza\'24 — Project Expo',
     recognition: '1st Prize Winner',
     eventOrAward: 'Technovegenza\'24 State Level Symposium',
@@ -44,7 +44,7 @@ export const achievementsData: Achievement[] = [
     image: '/certificates/technovegenza-24.jpg'
   },
   {
-    id: 'architect-appreciation-award',
+    id: 'architect-appreciation-2024',
     title: 'INVICTUS 2K24 — Certificate of Appreciation',
     recognition: 'I Prize (ARCHITECT Activity)',
     eventOrAward: 'INVICTUS 2K24',
